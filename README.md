@@ -157,6 +157,7 @@ Real systems you can read, run, and learn from.
 - [mini-coding-agent](https://github.com/rasbt/mini-coding-agent) - Minimal harness illustrating approvals, memory, bounded delegation, and durable transcripts.
 - [Building agents with the Claude Agent SDK (Anthropic)](https://claude.com/blog/building-agents-with-the-claude-agent-sdk) - Production-oriented SDK guide covering sessions, tools, and orchestration support.
 - [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) - Hands-on harness tutorial for building Claude Code-like systems from scratch.
+- [100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill) - Open source skill kit and CLI for Claude Code, Cursor and Codex that tackles fake completion: the agent plans first, keeps run state in files, and cannot call work done until tests and formal checks on the stated model pass.
 
 ## Templates
 
