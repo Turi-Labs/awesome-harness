@@ -88,6 +88,7 @@ Agents that run code need isolated environments. Don't skip this.
 
 Multi-agent coordination, loop control, and workflow design.
 
+- [Watchman](https://github.com/incordai/Watchman) - Coordinates existing coding agents through shared persistent memory, model routing, execution guards and automated auditing, reducing repeated context processing across agent sessions.
 - [How we built our multi-agent research system (Anthropic)](https://www.anthropic.com/engineering/multi-agent-research-system) - Architecture write-up: separation of roles, structured coordination, and harness design for research agents.
 - [Agent Frameworks, Runtimes, and Harnesses, Oh My! (LangChain)](https://blog.langchain.com/agent-frameworks-runtimes-and-harnesses-oh-my/) - Clear decomposition of what belongs in a framework vs. a runtime vs. a harness.
 - [LangGraph](https://github.com/langchain-ai/langgraph) - Graph-based runtime for resilient stateful agents with deterministic workflow control.
