@@ -56,6 +56,7 @@ The context window is a budget, not a dumping ground.
 - [claude-mem](https://github.com/thedotmack/claude-mem) - Plugin-style memory layer that captures session history and reinjects relevant context into future runs.
 - [Context-Engineering Handbook](https://github.com/davidkimai/Context-Engineering) - First-principles handbook on context engineering for agent systems.
 - [planning-with-files](https://github.com/OthmanAdi/planning-with-files) - Skill package for persistent file-based planning in coding-agent workflows.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Tool Design & Protocols
 
